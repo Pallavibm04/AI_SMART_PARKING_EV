@@ -1,0 +1,4 @@
+Radius_km,Min_samples,Clusters,Noise_locations,Noise_percentage
+5,5,649,10000,32.93
+10,5,600,5117,16.85
+15,5,367,2293,7.55

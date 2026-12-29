@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2 Score
+XGBoost,36.175,46.739,0.284
+Random Forest,36.198,46.498,0.292
+Decision Tree,38.795,51.372,0.135
